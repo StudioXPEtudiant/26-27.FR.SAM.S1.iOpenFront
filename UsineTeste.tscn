@@ -13,5 +13,5 @@ script = ExtResource("1_a7djf")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12919617, 2.09552, 0.20988464)
 shape = SubResource("BoxShape3D_mfd2r")
 
-[node name="Usine" parent="." unique_id=730091023 instance=ExtResource("2_76tca")]
-transform = Transform3D(0.997763, 0, 0, 0, 0.997763, 0, 0, 0, 0.997763, 0.2088896, 0, 0.06608558)
+[node name="Usine" parent="." unique_id=298092951 instance=ExtResource("2_76tca")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0089211, 0, 1.3816175)
