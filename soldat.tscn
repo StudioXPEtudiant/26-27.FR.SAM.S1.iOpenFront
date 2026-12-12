@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cjenvy8jfdobo"]
+
+[ext_resource type="Script" uid="uid://bvhf4s8agidx" path="res://soldat.gd" id="1_wfb0s"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sygbh"]
+albedo_color = Color(0.59244543, 0.98106927, 0.732722, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_mfd2r"]
+material = SubResource("StandardMaterial3D_sygbh")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_dfbk1"]
+
+[node name="Soldat" type="CharacterBody3D" unique_id=588280697 groups=["Soldats"]]
+script = ExtResource("1_wfb0s")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=8298851]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("CapsuleMesh_mfd2r")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1750338708]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_dfbk1")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1957863753]

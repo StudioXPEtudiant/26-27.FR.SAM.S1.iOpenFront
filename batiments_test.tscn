@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dgqlyh8pd2v7"]
+
+[ext_resource type="Script" uid="uid://cqx2okrb58qdf" path="res://cube_clic.gd" id="1_c5yin"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j24c4"]
+albedo_color = Color(1, 1, 0.2, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mfd2r"]
+material = SubResource("StandardMaterial3D_j24c4")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dfbk1"]
+
+[node name="Node3D" type="StaticBody3D" unique_id=1393432043 groups=["batiments"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+script = ExtResource("1_c5yin")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=318098929]
+mesh = SubResource("BoxMesh_mfd2r")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=201432845]
+shape = SubResource("BoxShape3D_dfbk1")

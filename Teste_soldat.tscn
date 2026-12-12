@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://bbtkj0ycibrec"]
+
+[ext_resource type="Script" uid="uid://t0m4tn3xdw7x" path="res://teste_soldat.gd" id="1_3l2on"]
+[ext_resource type="PackedScene" uid="uid://cjenvy8jfdobo" path="res://soldat.tscn" id="2_ptl3k"]
+[ext_resource type="PackedScene" uid="uid://cl3tvk8f2i1kv" path="res://Soldat_target.tscn" id="3_gybji"]
+[ext_resource type="PackedScene" uid="uid://dgqlyh8pd2v7" path="res://batiments_test.tscn" id="4_a2xer"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_dfbk1"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_dfbk1"]
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_mfd2r"]
+vertices = PackedVector3Array(-5.5389967, 0.703125, -3.926303, -5.5389967, 0.703125, 3.823697, 5.4610033, 0.703125, 3.823697, 5.4610033, 0.703125, -3.926303)
+polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1)]
+
+[sub_resource type="BoxMesh" id="BoxMesh_dfbk1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mfd2r"]
+size = Vector3(7.4547424, 0.37597656, 5.4349365)
+
+[node name="Node" type="Node" unique_id=99958775]
+script = ExtResource("1_3l2on")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=119562915]
+transform = Transform3D(1, 0, 0, 0, 0.9432707, 0.33202475, 0, -0.33202475, 0.9432707, 0, 3.4653506, 7.8568416)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1751293916]
+transform = Transform3D(1, 0, 0, 0, 0.8117559, 0.5839969, 0, -0.5839969, 0.8117559, -3.5774937, 4.511976, 6.4680552)
+
+[node name="test" type="RigidBody3D" parent="." unique_id=130929738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 2.783055, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="test" unique_id=638356080]
+mesh = SubResource("CapsuleMesh_dfbk1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="test" unique_id=391749625]
+shape = SubResource("CapsuleShape3D_dfbk1")
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1805172749]
+navigation_mesh = SubResource("NavigationMesh_mfd2r")
+
+[node name="Sol" type="StaticBody3D" parent="NavigationRegion3D" unique_id=964588688]
+transform = Transform3D(1.6191413, 0, 0, 0, 1, 0, 0, 0, 1.62497, 0, 0, 0)
+disable_mode = 1
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="NavigationRegion3D/Sol" unique_id=1408728652]
+transform = Transform3D(7.459505, 0, 0, 0, 0.36708194, 0, 0, 0, 5.4456, 0, 0.15775323, -0.0011291504)
+mesh = SubResource("BoxMesh_dfbk1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Sol" unique_id=1611044282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0021514893, 0.14111328, 0.00018310547)
+shape = SubResource("BoxShape3D_mfd2r")
+
+[node name="Soldat" parent="." unique_id=588280697 instance=ExtResource("2_ptl3k")]
+
+[node name="Soldat_target" parent="." unique_id=595825055 groups=["cible_teleportation"] instance=ExtResource("3_gybji")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.402644, 0.3291011, -1.5269241)
+
+[node name="Node3D" parent="." unique_id=1393432043 instance=ExtResource("4_a2xer")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5734625, 6.5300436, 3.0386848)
+
+[node name="Node3D2" parent="." unique_id=1341458067 instance=ExtResource("4_a2xer")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.556112, 1.3291011, 2.7565846)
+
+[node name="Node3D3" parent="." unique_id=448621471 instance=ExtResource("4_a2xer")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.093842, 1.3291016, -1.6148167)
+
+[node name="Node3D4" parent="." unique_id=2144911166 instance=ExtResource("4_a2xer")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.21903, 1.3291011, 1.8127165)

@@ -4,11 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://kxtfs4bnoaww"
-valid=false
+path="res://.godot/imported/LanceMissile.blend-62cfc9ba172bafc89927fc90d130df15.scn"
 
 [deps]
 
-source_file="res://LanceMissile.blend"
+source_file="res://Ui/LanceMissile.blend"
+dest_files=["res://.godot/imported/LanceMissile.blend-62cfc9ba172bafc89927fc90d130df15.scn"]
 
 [params]
 
