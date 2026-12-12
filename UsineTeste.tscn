@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://qywa5rq6diq2"]
+
+[ext_resource type="Script" uid="uid://cqx2okrb58qdf" path="res://cube_clic.gd" id="1_a7djf"]
+[ext_resource type="PackedScene" uid="uid://cwbkcp124inv1" path="res://Ui/Usine.blend" id="2_76tca"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mfd2r"]
+size = Vector3(4.2954407, 3.0447998, 5.7326965)
+
+[node name="StaticBody3D" type="StaticBody3D" unique_id=1773691484]
+script = ExtResource("1_a7djf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=266663714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12919617, 2.09552, 0.20988464)
+shape = SubResource("BoxShape3D_mfd2r")
+
+[node name="Usine" parent="." unique_id=730091023 instance=ExtResource("2_76tca")]
+transform = Transform3D(0.997763, 0, 0, 0, 0.997763, 0, 0, 0, 0.997763, 0.2088896, 0, 0.06608558)

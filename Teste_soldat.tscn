@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cjenvy8jfdobo" path="res://soldat.tscn" id="2_ptl3k"]
 [ext_resource type="PackedScene" uid="uid://cl3tvk8f2i1kv" path="res://Soldat_target.tscn" id="3_gybji"]
 [ext_resource type="PackedScene" uid="uid://dgqlyh8pd2v7" path="res://batiments_test.tscn" id="4_a2xer"]
+[ext_resource type="PackedScene" uid="uid://qywa5rq6diq2" path="res://UsineTeste.tscn" id="5_kl7l1"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_dfbk1"]
 
@@ -67,3 +68,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.093842, 1.3291016, -1.6148
 
 [node name="Node3D4" parent="." unique_id=2144911166 instance=ExtResource("4_a2xer")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.21903, 1.3291011, 1.8127165)
+
+[node name="StaticBody3D" parent="." unique_id=1773691484 instance=ExtResource("5_kl7l1")]
+transform = Transform3D(0.42163342, 0, 0, 0, 0.4544503, 0, 0, 0, 0.320803, -1.135438, 2.0877347, 4.9922795)
